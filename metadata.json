@@ -1,0 +1,6 @@
+{
+  "name": "Campus Reserve",
+  "description": "University room and resource booking system for Arid University with real-time availability, role-based access, and database-enforced double-booking prevention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
